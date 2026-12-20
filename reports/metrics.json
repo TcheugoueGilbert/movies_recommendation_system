@@ -1,0 +1,72 @@
+{
+  "Count (original notebook)": {
+    "genre_hit": 0.8915,
+    "genre_jaccard": 0.49882954359054565,
+    "same_director": 0.024375,
+    "same_language": 0.8713333333333333,
+    "same_company": 0.07395833333333333,
+    "year_gap_median": 7.0,
+    "coverage": 0.8364583333333333,
+    "diversity": 0.7548571782701335,
+    "mean_rating": 5.9662375,
+    "mean_votes": 618.6604166666667,
+    "latency_ms": 3.0449254500000222,
+    "vocab": 5000
+  },
+  "TF-IDF (default)": {
+    "genre_hit": 0.8004583333333334,
+    "genre_jaccard": 0.3932557702064514,
+    "same_director": 0.042208333333333334,
+    "same_language": 0.8879583333333333,
+    "same_company": 0.089,
+    "year_gap_median": 7.0,
+    "coverage": 0.9575,
+    "diversity": 0.9116600702058296,
+    "mean_rating": 6.067666666666667,
+    "mean_votes": 680.8534583333334,
+    "latency_ms": 2.5712843750000047,
+    "vocab": 5000
+  },
+  "TF-IDF + bigrams": {
+    "genre_hit": 0.8077083333333334,
+    "genre_jaccard": 0.4362539052963257,
+    "same_director": 0.050458333333333334,
+    "same_language": 0.8907916666666666,
+    "same_company": 0.095125,
+    "year_gap_median": 7.0,
+    "coverage": 0.958125,
+    "diversity": 0.9213465406761149,
+    "mean_rating": 6.054170833333335,
+    "mean_votes": 678.861375,
+    "latency_ms": 3.092298910000011,
+    "vocab": 10000
+  },
+  "TF-IDF + quality 0.2": {
+    "genre_hit": 0.8019166666666667,
+    "genre_jaccard": 0.3932849168777466,
+    "same_director": 0.043916666666666666,
+    "same_language": 0.883375,
+    "same_company": 0.0895,
+    "year_gap_median": 7.0,
+    "coverage": 0.9445833333333333,
+    "diversity": 0.9118873599926125,
+    "mean_rating": 6.2315875,
+    "mean_votes": 865.6921666666667,
+    "latency_ms": 3.2500265099999126,
+    "vocab": 5000
+  },
+  "random (floor)": {
+    "genre_hit": 0.49895833333333334,
+    "genre_jaccard": 0.16938811540603638,
+    "same_director": 0.0005833333333333334,
+    "same_language": 0.8807916666666666,
+    "same_company": 0.022541666666666668,
+    "year_gap_median": 8.0,
+    "coverage": 0.99375,
+    "diversity": 0.9469682992286372,
+    "mean_rating": 6.076991666666666,
+    "mean_votes": 687.7499166666666,
+    "latency_ms": 0.0,
+    "vocab": 0
+  }
+}

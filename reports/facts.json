@@ -1,0 +1,349 @@
+{
+ "n": 4800,
+ "genres": 20,
+ "years": [
+  1916,
+  2017
+ ],
+ "top_genres": {
+  "Drama": 2296,
+  "Comedy": 1722,
+  "Thriller": 1274,
+  "Action": 1154,
+  "Romance": 894
+ },
+ "vocab": 5000,
+ "median_rating50": 6.4,
+ "density": 0.006048875,
+ "examples": {
+  "Spider-Man 2": [
+   [
+    "Spider-Man 3",
+    2007,
+    0.499,
+    [
+     "spider",
+     "parker",
+     "alter"
+    ]
+   ],
+   [
+    "Spider-Man",
+    2002,
+    0.428,
+    [
+     "parker",
+     "spider",
+     "tobeymaguir"
+    ]
+   ],
+   [
+    "The Amazing Spider-Man",
+    2012,
+    0.239,
+    [
+     "parker",
+     "peter",
+     "ego"
+    ]
+   ],
+   [
+    "The Amazing Spider-Man 2",
+    2014,
+    0.226,
+    [
+     "parker",
+     "peter",
+     "spider"
+    ]
+   ],
+   [
+    "Deadpool",
+    2016,
+    0.158,
+    [
+     "ego",
+     "superhero",
+     "alter"
+    ]
+   ]
+  ],
+  "The Dark Knight Rises": [
+   [
+    "The Dark Knight",
+    2008,
+    0.413,
+    [
+     "batman",
+     "gotham",
+     "attorney"
+    ]
+   ],
+   [
+    "Batman Begins",
+    2005,
+    0.319,
+    [
+     "batman",
+     "gotham",
+     "gothamc"
+    ]
+   ],
+   [
+    "Batman Returns",
+    1992,
+    0.316,
+    [
+     "batman",
+     "gotham",
+     "gothamc"
+    ]
+   ],
+   [
+    "Batman Forever",
+    1995,
+    0.314,
+    [
+     "batman",
+     "gotham",
+     "attorney"
+    ]
+   ],
+   [
+    "Batman",
+    1989,
+    0.283,
+    [
+     "gotham",
+     "gothamc",
+     "crimefight"
+    ]
+   ]
+  ],
+  "Toy Story": [
+   [
+    "Toy Story 3",
+    2010,
+    0.46,
+    [
+     "andy",
+     "toy",
+     "buzz"
+    ]
+   ],
+   [
+    "Toy Story 2",
+    1999,
+    0.443,
+    [
+     "toy",
+     "andy",
+     "buzz"
+    ]
+   ],
+   [
+    "Small Soldiers",
+    1998,
+    0.184,
+    [
+     "toy",
+     "toycomestolif",
+     "comedi"
+    ]
+   ],
+   [
+    "For Your Consideration",
+    2006,
+    0.158,
+    [
+     "buzz",
+     "learn",
+     "comedi"
+    ]
+   ],
+   [
+    "Child's Play",
+    1988,
+    0.152,
+    [
+     "toy",
+     "birthday",
+     "toycomestolif"
+    ]
+   ]
+  ],
+  "Avatar": [
+   [
+    "Aliens",
+    1986,
+    0.246,
+    [
+     "marin",
+     "alien",
+     "jamescameron"
+    ]
+   ],
+   [
+    "Falcon Rising",
+    2014,
+    0.197,
+    [
+     "marin",
+     "battl",
+     "adventur"
+    ]
+   ],
+   [
+    "Star Trek Into Darkness",
+    2013,
+    0.18,
+    [
+     "zoesaldana",
+     "futurist",
+     "torn"
+    ]
+   ],
+   [
+    "Battle: Los Angeles",
+    2011,
+    0.163,
+    [
+     "marin",
+     "alien",
+     "battl"
+    ]
+   ],
+   [
+    "The Book of Life",
+    2014,
+    0.156,
+    [
+     "zoesaldana",
+     "torn",
+     "follow"
+    ]
+   ]
+  ],
+  "Toy Story + Finding Nemo": [
+   [
+    "Toy Story 3",
+    2010,
+    0.366,
+    [
+     "andy",
+     "toy",
+     "buzz"
+    ]
+   ],
+   [
+    "Toy Story 2",
+    1999,
+    0.342,
+    [
+     "toy",
+     "andy",
+     "buzz"
+    ]
+   ],
+   [
+    "Bolt",
+    2008,
+    0.161,
+    [
+     "anim",
+     "home",
+     "separ"
+    ]
+   ],
+   [
+    "Dwegons",
+    2014,
+    0.156,
+    [
+     "bring",
+     "anim",
+     "home"
+    ]
+   ],
+   [
+    "Shark Tale",
+    2004,
+    0.145,
+    [
+     "fish",
+     "vegetarian",
+     "anim"
+    ]
+   ]
+  ],
+  "The Godfather": [
+   [
+    "The Godfather: Part III",
+    1990,
+    0.237,
+    [
+     "francisfordcoppola",
+     "alpacino",
+     "itali"
+    ]
+   ],
+   [
+    "The Godfather: Part II",
+    1974,
+    0.236,
+    [
+     "francisfordcoppola",
+     "alpacino",
+     "mafia"
+    ]
+   ],
+   [
+    "The Master of Disguise",
+    2002,
+    0.146,
+    [
+     "patriarch",
+     "italian",
+     "attempt"
+    ]
+   ],
+   [
+    "This Thing of Ours",
+    2005,
+    0.145,
+    [
+     "jamescaan",
+     "mafia",
+     "drama"
+    ]
+   ],
+   [
+    "Donnie Brasco",
+    1997,
+    0.138,
+    [
+     "mafia",
+     "alpacino",
+     "crime"
+    ]
+   ]
+  ]
+ },
+ "avatar_tags": "in the 22nd century, a parapleg marin is dispatch to the moon pandora on a uniqu mission, but becom torn between follow order and protect an alien civilization. action adventur fantasi sciencefict cultureclash futur spacewar spacecoloni societi spacetravel futurist romanc space alien tribe alienplanet cgi marin soldier battl loveaffair antiwar powerrel mindandsoul 3d samworthington zoesaldana sigourneyweav jamescamer\u2026",
+ "avatar_meta": {
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy",
+   "Science Fiction"
+  ],
+  "director": [
+   "James Cameron"
+  ],
+  "cast": [
+   "Sam Worthington",
+   "Zoe Saldana",
+   "Sigourney Weaver"
+  ]
+ }
+}

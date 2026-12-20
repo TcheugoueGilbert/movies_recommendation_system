@@ -1,0 +1,31 @@
+# Central configuration. Paths are relative to the project root.
+paths:
+  raw_dir: data
+  movies_csv: tmdb_5000_movies.csv
+  credits_csv: tmdb_5000_credits.csv
+  artifacts_dir: artifacts
+  reports_dir: reports
+
+ingestion:
+  # Optional: only used by `movierec ingest --download`
+  dataset_download_url: https://github.com/entbappy/Branching-tutorial/raw/master/tmdb_5000_credits.zip
+
+features:
+  top_cast: 3            # number of billed actors kept per movie
+  vectorizer: tfidf      # tfidf | count
+  max_features: 5000
+  ngram_range: [1, 1]
+  stop_words: english
+  stem: true
+
+model:
+  top_k_default: 5
+  # Blend of content similarity and a Bayesian "quality" prior (0 = pure content)
+  quality_weight: 0.0
+
+poster:
+  base_url: https://api.themoviedb.org/3/movie/{movie_id}
+  image_base: https://image.tmdb.org/t/p/w500
+  # The API key is read from the TMDB_API_KEY environment variable (never stored in git)
+  api_key_env: TMDB_API_KEY
+  timeout_seconds: 5

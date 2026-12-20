@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "movierec"
+version = "1.0.0"
+description = "Content-based movie recommender (TMDB 5000) with a reproducible pipeline, evaluation and Streamlit app"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Tcheugoue Gilbert" }]
+dependencies = [
+  "numpy>=1.26", "pandas>=2.1", "scipy>=1.11", "scikit-learn>=1.4",
+  "nltk>=3.8", "PyYAML>=6.0", "requests>=2.31",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.35"]
+dev = ["pytest>=8.0", "matplotlib>=3.8"]
+
+[project.scripts]
+movierec = "movierec.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,10 @@
+{
+  "movies_rows": 4803,
+  "credits_rows": 4803,
+  "ids_without_match": 0,
+  "duplicate_titles": 3,
+  "missing_overview": 3,
+  "catalog_rows": 4800,
+  "train_seconds": 12.73,
+  "vocab_size": 5000
+}
